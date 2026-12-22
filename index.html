@@ -105,7 +105,6 @@
       <p id="note"></p>
       <p id="limites"></p>
       <p id="source"></p>
-      <p id="ia"></p>
     </details>
   </div>
 </div>
@@ -141,7 +140,6 @@ const CONFIG = {
   LIMITES: "Limites : la canopée provient du lidar 2010-2020 (végétation de 2 m et plus) et sous-estime les quartiers construits depuis (11,8 % des logements datent de 2016 ou après). Le réseau de la Ville ne contient pas les trottoirs ni les passages informels : la distance réseau est prudente; à vol d'oiseau, 59,0 % des logements atteindraient le critère 300 au lieu de 31,7 %. Les terrains d'école et les espaces verts non municipaux ne sont pas comptés. Une AD est un milieu de vie moyen : ses valeurs ne décrivent pas chaque ménage (sophisme écologique). AD « n. d. » : moins de 30 logements ou sans indice de défavorisation. Aucune donnée individuelle n'est affichée.",
   SOURCE: "Sources : MAMH, rôle d'évaluation foncière géoréférencé 2026; INSPQ et CERFO, canopée de la RMR de Sherbrooke (2022); Ville de Sherbrooke, aires aménagées, segments de rue, sentiers pédestres, pistes cyclables et arrondissements (extraction du 21 décembre 2026); INSPQ, indice de défavorisation matérielle et sociale 2021; Statistique Canada, aires de diffusion 2021. Données Québec, licence CC-BY 4.0. Règle 3-30-300 : Konijnendijk (2023).",
   AUTEUR: "Ibrahima Sow, GAE703 Géomatique de la santé et de la sécurité, Université de Sherbrooke, décembre 2026",
-  IA: "Usage de l'IA générative (niveau 3) : Claude (Anthropic, modèle Opus 5.5), décembre 2026. Tâches : scripts arcpy de préparation et de calcul, script d'agrégation, adaptation du gabarit Leaflet du cours. Vérifié par l'auteur : nombre de logements et d'AD, doublons des services de la Ville, comparaison réseau et vol d'oiseau, chaque fonction de l'application testée.",
 
   CENTRE: [45.40, -71.90],
   ZOOM: 11
@@ -165,7 +163,6 @@ document.getElementById("public").textContent = CONFIG.PUBLIC;
 document.getElementById("note").textContent = CONFIG.NOTE;
 document.getElementById("limites").textContent = CONFIG.LIMITES;
 document.getElementById("source").textContent = CONFIG.SOURCE + " Réalisation : " + CONFIG.AUTEUR + ".";
-document.getElementById("ia").textContent = CONFIG.IA;
 const choix = document.getElementById("indicateur");
 CONFIG.INDICATEURS.forEach((ind, i) => { const o = document.createElement("option"); o.value = i; o.textContent = ind.libelle; choix.appendChild(o); });
 
